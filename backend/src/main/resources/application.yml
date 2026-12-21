@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: campus-market
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/campus_market?useUnicode=true&characterEncoding=utf8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+    username: market
+    password: market123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 10MB
+  jackson:
+    time-zone: Asia/Shanghai
+
+app:
+  jwt:
+    # 仅用于课程实验的演示密钥，生产环境请改为环境变量注入
+    secret: campus-market-jwt-secret-2026-change-me-in-production
+    expire-hours: 168
+  upload-dir: ./uploads
