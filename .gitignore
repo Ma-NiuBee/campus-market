@@ -24,3 +24,5 @@ backend/uploads/*
 !backend/uploads/seed/
 !backend/uploads/.gitkeep
 *.log
+
+*.pid
