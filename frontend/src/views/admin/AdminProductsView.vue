@@ -32,7 +32,7 @@
             <tr>
               <th style="width: 72px">图片</th>
               <th>商品信息</th>
-              <th>卖家</th>
+              <th style="width: 86px">卖家</th>
               <th>价格</th>
               <th>状态</th>
               <th>发布时间</th>
@@ -47,7 +47,7 @@
                 <div class="muted desc-line">{{ p.description }}</div>
                 <div class="muted small">#{{ p.id }} · {{ p.categoryName }}</div>
               </td>
-              <td>{{ p.sellerName }}</td>
+              <td class="nowrap">{{ p.sellerName }}</td>
               <td class="price">{{ Number(p.price).toFixed(2) }}</td>
               <td>
                 <span class="badge" :class="statusOf(p.status).cls">{{ statusOf(p.status).label }}</span>
